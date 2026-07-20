@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav-bar">
+        <div class="logo-section">
+        <h1>Task<span>Flow</span></h1>
+        <p>Organize your day, one task at a time</p>
+        </div>
+           <button id="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+    </header>
+
+    <section class="task-input-section">
+        <input type="text" placeholder="Enter Your Task" id="task-input">
+        <div class="task-controls">
+        <select name="Priority" id="priority">
+            <option value="">Select priority</option>
+            <option value="low">Less Important</option>
+            <option value="medium">Important</option>
+            <option value="high">Most Important</option>
+        </select>
+        <select name="status" id="status">
+            <option value="">Select status</option>
+            <option value="not-started">Not started</option>
+            <option value="ongoing">Ongoing</option>
+            <option value="completed">Completed</option>
+        </select>
+        <button id="add-task-btn" class="add-task"><i class="fa-solid fa-plus"></i>Add Task</button>
+        </div>   
+    </section>
+    <input
+    type="text"
+    id="search-input"
+    placeholder="🔍 Search tasks..."
+>
+
+    <!-- ===========================
+        TASK OVERVIEW
+=========================== -->
+
+<section class="task-overview">
+
+    <div class="total-task">
+
+        <h2>Total Tasks</h2>
+
+        <p id="total-task-count">0</p>
+
+    </div>
+
+    <div class="task-status">
+
+        <div class="status-box" id="not-started-box">
+
+            <h3> <i class="fa-regular fa-hourglass-half"></i> Not Started</h3>
+
+            <span id="not-started-count">0</span>
+
+        </div>
+
+        <div class="status-box" id="ongoing-box">
+
+            <h3><i class="fa-solid fa-spinner"></i> In Progress</h3>
+
+            <span id="ongoing-count">0</span>
+
+        </div>
+
+        <div class="status-box" id="completed-box">
+
+            <h3><i class="fa-solid fa-circle-check"></i> Completed</h3>
+
+            <span id="completed-count">0</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="not-started">Not Started</button>
+    <button class="filter-btn" data-filter="ongoing">Ongoing</button>
+    <button class="filter-btn" data-filter="completed">Completed</button>
+</div>
+
+<!-- ===========================
+        TASK LIST
+=========================== -->
+
+<section class="task-list">
+    
+
+
+    <!-- JavaScript will create task cards here -->
+
+</section>
+<div id="delete-modal">
+    <div class="modal-content">
+    <h2>Delete Task</h2>
+    <p>Are you sure you want to delete this task?</p>
+    <div class="modal-buttons">
+        <button id="cancel-btn">Cancel</button>
+        <button id="confirm-delete-btn">Delete</button>
+    </div>
+    </div>
+        
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+<footer class="footer">
+    <p>Made with ❤️ by Asmiya</p>
+</footer>
+</html>
